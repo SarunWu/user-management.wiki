@@ -22,3 +22,10 @@ Finally, to containerize the application, **Docker** is used as an orchestrator 
 
 ## Database design
 ![user-management-database](https://github.com/user-attachments/assets/c0150a2d-fd45-4595-8727-54068891e814)
+
+
+## API Overview
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/57f7e429-e415-4d5d-9caf-f1e8a8e41e9b">
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/b1e5e0b4-df7b-452b-aa7b-80ca52a54fba">
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/9edda9d9-22bc-40d4-830f-1fae51269935">
+
